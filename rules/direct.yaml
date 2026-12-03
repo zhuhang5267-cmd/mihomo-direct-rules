@@ -1,3 +1,7 @@
-# 自定义直连域名规则；修改后提交并推送到 GitHub。
+# 自定义直连规则；修改后提交并推送到 GitHub。
 payload:
-  - 'DOMAIN,xrn.080866.xyz' # 精确匹配该域名
+  - 'DOMAIN,xrn.080866.xyz' # 精确匹配
+  - 'DOMAIN-SUFFIX,09aaw4.com' # 匹配该域名及其子域名
+  - 'DOMAIN-SUFFIX,shfgws.cn' # 匹配该域名及其子域名
+  - 'DOMAIN-SUFFIX,udeaip.top' # 匹配该域名及其子域名
+  - 'DOMAIN-SUFFIX,dgbyx.com' # 匹配该域名及其子域名

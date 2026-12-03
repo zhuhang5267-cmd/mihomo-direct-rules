@@ -1,0 +1,11 @@
+# 自定义 AI 相关域名规则；修改后提交并推送到 GitHub。
+payload:
+  - 'DOMAIN-SUFFIX,workbuddy.ai' # AI 专用
+  - 'DOMAIN-SUFFIX,googleapis.cn' # AI 专用
+  - 'DOMAIN-SUFFIX,googleapis.com' # AI 专用
+  - 'DOMAIN-SUFFIX,grok.com' # AI 专用
+  - 'DOMAIN-SUFFIX,x.ai' # AI 专用
+  - 'DOMAIN-KEYWORD,chatgpt' # AI 专用
+  - 'DOMAIN-KEYWORD,gemini' # AI 专用
+  - 'DOMAIN-KEYWORD,openai' # AI 专用
+  - 'DOMAIN-KEYWORD,anthropic' # AI 专用

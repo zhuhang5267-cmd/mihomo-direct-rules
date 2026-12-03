@@ -1,0 +1,3 @@
+# 自定义国内直连域名规则；修改后提交并推送到 GitHub。
+payload:
+  - 'DOMAIN-SUFFIX,codebuddy.cn' # 国内直连
