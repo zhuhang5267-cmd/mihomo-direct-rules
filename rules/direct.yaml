@@ -1,2 +1,3 @@
+# 自定义直连域名规则；修改后提交并推送到 GitHub。
 payload:
-  - 'DOMAIN,xrn.080866.xyz'
+  - 'DOMAIN,xrn.080866.xyz' # 精确匹配该域名
